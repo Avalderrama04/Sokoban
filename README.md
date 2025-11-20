@@ -15,11 +15,13 @@ their textures.
 ## Usage
 Compile the project via `make`, then run the program as follows: 
 
-Some sample levels are in the project root 
 `./Sokoban <level map>`
+
+Some sample levels are in the project root 
 
 
 
 ## Acknowledgements
 I obtained the victory image from here: https://aimbotjpegforfortnite.blogspot.com/2020/10/fortnite-win-maker.html
+
 
